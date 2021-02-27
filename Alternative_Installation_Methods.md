@@ -1,4 +1,4 @@
-### NGINX install
+## NGINX install
 
 You can use NGINX reverse proxy to use VueTorrent, without making any change to qBittorrent. 
 
@@ -17,7 +17,7 @@ server {
   }
 }
 ```
-## NGINX install for older QBit versions.
+## NGINX install for older QBit versions (not guaranteed to work)
 
 ```
 server {
