@@ -1,4 +1,4 @@
 Welcome to the VueTorrent wiki!
 
-[Alternative Installation Methods](Alternative Installation Methods)
+[Alternative_Installation_Methods](Alternative Installation Methods)
 [FAQ](FAQ)
