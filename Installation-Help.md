@@ -1,2 +1,0 @@
-## UnRaid
-If you're having troubling getting VueTorrent up and running, I suggest you check out [this](https://www.youtube.com/watch?v=60KXMYQDMGY) video. It is targeted at installing on UnRaid but it can also help out with other installation methods.
