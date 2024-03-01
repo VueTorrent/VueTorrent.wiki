@@ -8,7 +8,7 @@ Start by running `crontab -e` to open your cron configuration file.
 
 After that you can add a new job that will periodically check for updates. You can use [Crontab Guru](https://crontab.guru/) for any help with setting up the command.
 
-Example: `0 * * * * git -C /path/to/vuetorrent pull` will run every hour.
+Example: `0 * * * * git -C /path/to/vuetorrent pull` will check for updates every hour.
 
 ## Using systemd
 
@@ -45,4 +45,3 @@ Once both files are created, you need to install the timer:
 - `sudo systemctl daemon-reload`
 - `sudo systemctl enable update-vuetorrent.timer`
 - `sudo systemctl start update-vuetorrent.timer`
-
