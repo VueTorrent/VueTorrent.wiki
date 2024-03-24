@@ -1,3 +1,7 @@
+## Apache install
+
+See [#1595](https://github.com/VueTorrent/VueTorrent/discussions/1595)
+
 ## NGINX install
 
 You can use NGINX reverse proxy to use VueTorrent, without making any change to qBittorrent. 
