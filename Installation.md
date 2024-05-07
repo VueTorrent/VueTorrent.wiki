@@ -43,7 +43,7 @@ If you're having troubling getting VueTorrent up and running, I suggest you chec
 
 ## Alternative methods
 
-[May work for older QBit versions](../Alternative-Installation-Methods)
+[May work for older QBit versions](https://github.com/VueTorrent/VueTorrent/wiki/Alternative-Installation-Methods)
 
 # Install Optional Backend
 
