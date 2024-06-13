@@ -2,6 +2,13 @@
 
 See [#1595](https://github.com/VueTorrent/VueTorrent/discussions/1595)
 
+Simply create a `.htaccess` file in the `public` folder:
+```apache
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(api.*)$ http://localhost:WEBUI_PORT/$1 [P,L]
+```
+
 ## NGINX install
 
 You can use NGINX reverse proxy to use VueTorrent, without making any change to qBittorrent. 
@@ -23,7 +30,7 @@ server {
 ```
 ## NGINX install for older QBit versions (not guaranteed to work)
 
-```
+```nginx
 server {
     listen 80;
     server_name mydomain.com;
