@@ -71,3 +71,17 @@ qbittorrent:
   restart: unless-stopped
 ```
 [More info here](https://github.com/arafatamim/linuxserver-io-mod-vuetorrent)
+
+## Caddy install
+
+```caddy
+handle /vue* {
+        redir /vue /vue/
+        uri strip_prefix /vue
+        handle /api* {
+                reverse_proxy * localhost:{$QBIT_WEBUI_PORT}                                                             
+        }                                                                                                             
+        root * /workdir/vuetorrent/public                                                             
+        file_server                    
+}
+```
