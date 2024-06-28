@@ -42,7 +42,7 @@ Make sure you use Node 20 or higher.
 
 1. Add the following environment variable to your docker container:
 ```dotenv
-DOCKER_MODS=ghcr.io/gabe565/linuxserver-mod-vuetorrent
+DOCKER_MODS=ghcr.io/vuetorrent/vuetorrent-lsio-mod:latest
 ```
 2. Edit your qBittorrent configuration to use alternative WebUI
    1. Settings > WebUI > Use alternative WebUI: checked
