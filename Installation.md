@@ -48,6 +48,10 @@ DOCKER_MODS=ghcr.io/vuetorrent/vuetorrent-lsio-mod:latest
    1. Settings > WebUI > Use alternative WebUI: checked
    1. Settings > WebUI > Files location: `/vuetorrent`
 
+If you want to stick to a specific version, either to rollback or to disable updates, you must change the `latest` tag above.
+
+The list of available versions can be found [on the package page](https://github.com/VueTorrent/VueTorrent/pkgs/container/vuetorrent-lsio-mod/versions)
+
 ## Lazy/Easy
 
 Use [hotio's qbittorrent docker image](https://hotio.dev/containers/qbittorrent/), that comes pre-packed with VueTorrent.
