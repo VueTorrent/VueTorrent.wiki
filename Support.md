@@ -2,7 +2,7 @@
 
 Developer tools (or simply DevTools) are debugging tools inside browsers that allows users and developers to gather as much information possible to help debug applications and diagnose errors that may happen.
 
-DevTools are easily accessible on Desktop. Each browser has its own way to enable it, google is your friend 😉.
+DevTools are easily accessible on Desktop, following will include steps for Microsoft Edge. **Each browser has its own way to enable it**, google is your friend 😉.
 
 On mobile devices it's way more complicated, but if you got the courage that's still possible 💪.
 
