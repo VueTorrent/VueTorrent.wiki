@@ -50,6 +50,8 @@ DOCKER_MODS=ghcr.io/vuetorrent/vuetorrent-lsio-mod:latest
 
 If you want to stick to a specific version, either to rollback or to disable updates, you must change the `latest` tag above.
 
+Similar to the [Nightly branch](#nightly-version), you can use the `nightly` tag to use the latest commits.
+
 The list of available versions can be found [on the package page](https://github.com/VueTorrent/VueTorrent/pkgs/container/vuetorrent-lsio-mod/versions)
 
 ## Lazy/Easy
