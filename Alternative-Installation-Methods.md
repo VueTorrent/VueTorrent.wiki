@@ -45,31 +45,6 @@ server {
     }
 }
 ```
-## Mod for LinuxServer.io's container
-
-Add an environment variable called `DOCKER_MODS` with the value `ghcr.io/vuetorrent/vuetorrent-lsio-mod` when creating the container.
-
-Example: `docker-compose.yml`
-```yml
-...
-qbittorrent:
-  image: linuxserver/qbittorrent
-  container_name: qbittorrent
-  environment:
-    - PUID=1000
-    - PGID=1000
-    - UMASK=022
-    - WEBUI_PORT=8080
-    - DOCKER_MODS=ghcr.io/vuetorrent/vuetorrent-lsio-mod  # <<<<<
-  volumes:
-    - ./data/qbittorrent:/config
-    - /home/user/Downloads:/downloads
-  ports:
-    - 8080:8080
-    - 6881:6881
-    - 6881:6881/udp
-  restart: unless-stopped
-```
 
 ## Caddy install
 
