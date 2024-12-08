@@ -38,7 +38,7 @@ Make sure you use Node 20 or higher.
 
 > [!WARNING]
 >
-> Only available when using the linuxserver.io qBittorrent image
+> Only available when using the linuxserver.io qBittorrent image: `lscr.io/linuxserver/qbittorrent`
 
 1. Add the following environment variable to your docker container:
 ```dotenv
