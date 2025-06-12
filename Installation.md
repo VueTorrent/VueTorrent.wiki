@@ -54,10 +54,6 @@ Similar to the [Nightly branch](#nightly-version), you can use the `nightly` tag
 
 The list of available versions can be found [on the package page](https://github.com/VueTorrent/VueTorrent/pkgs/container/vuetorrent-lsio-mod/versions)
 
-## Lazy/Easy
-
-Use [hotio's qbittorrent docker image](https://hotio.dev/containers/qbittorrent/), that comes pre-packed with VueTorrent.
-
 ## UnRaid
 If you're having troubling getting VueTorrent up and running, I suggest you check out [this](https://www.youtube.com/watch?v=60KXMYQDMGY) video. It is targeted at installing on UnRaid but it can also help out with other installation methods.
 
