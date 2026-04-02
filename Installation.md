@@ -40,6 +40,10 @@ Make sure you use Node 20 or higher.
 >
 > Only available when using the linuxserver.io qBittorrent image: `lscr.io/linuxserver/qbittorrent`
 
+> [!WARNING]
+>
+> **For QNAP users:** Changing permissions when copying the `/vuetorrent` directory is currently broken ([see this issue](https://github.com/linuxserver/docker-swag/issues/514)). Until the QTS 6 release fixes this, manual or Git installations are recommended.
+
 1. Add the following environment variable to your docker container:
 ```dotenv
 DOCKER_MODS=ghcr.io/vuetorrent/vuetorrent-lsio-mod:latest
