@@ -12,6 +12,10 @@ drwxrwsr-x+ 3 larsluph users 4.0K Jan 20 16:00 public
 -rw-rw-r--  1 larsluph users    5 Jan  9 13:45 version.txt
 ```
 
+> [!NOTE]
+>
+> The folder configured inside qBittorrent MUST INCLUDE the `public` folder or you will receive the famous "Unacceptable file type, only regular file is allowed." error.
+
 ## Using Git
 
 ### Stable version
